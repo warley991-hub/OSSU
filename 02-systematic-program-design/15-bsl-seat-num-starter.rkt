@@ -1,0 +1,26 @@
+;; The first three lines of this file were inserted by DrRacket. They record metadata
+;; about the language level of this file in a form that our tools can easily process.
+#reader(lib "htdp-beginner-reader.ss" "lang")((modname seat-num-starter) (read-case-sensitive #t) (teachpacks ()) (htdp-settings #(#t constructor repeating-decimal #f #t none #f () #t)))
+;; seat-num-starter.rkt
+
+;; PROBLEM:
+;;
+;; Imagine that you are designing a program to manage ticket sales for a
+;; theatre. (Also imagine that the theatre is perfectly rectangular in shape!)
+;;
+;; Design a data definition to represent a seat number in a row, where each
+;; row has 32 seats. (Just the seat number, not the row number.)
+
+;; SeatNum é um Natural[1, 32]
+;; interp. número do assento em uma fileira, 1 e 32 são assentos no corredor
+
+(define SN1 1)  ; corredor
+(define SN2 12) ; meio
+(define SN3 32) ; corredor
+
+#;
+(define (fn-for-seat-num sn)
+  (... sn))
+
+;; Regras do template usadas:
+;; - atomic non-distinct: Natural[1, 32]
